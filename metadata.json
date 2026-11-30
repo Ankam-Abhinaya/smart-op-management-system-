@@ -1,0 +1,6 @@
+{
+  "name": "PranaOP — Smart OP Queue Management System",
+  "description": "Multilingual hospital outpatient appointment booking, digital token generation, live queue tracking, online payments, and connected Patient, Doctor, and Admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
